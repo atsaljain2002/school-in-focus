@@ -1,0 +1,3 @@
+- [ ] Build shared school navigation, footer and two responsive pages.
+- [ ] Add class selector, admissions enquiry form and campus WhatsApp chooser.
+- [ ] Verify desktop/mobile rendering, page metadata, and current build diagnostics.
